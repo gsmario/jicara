@@ -15,11 +15,3 @@ $('[data-tel]').forEach(e=>e.href='tel:+34'+TEL.replace(/ /g,''));
 $('[data-mapa]').forEach(e=>{e.href=MAPA;e.target='_blank';e.rel='noopener'});
 $('[data-carta]').forEach(e=>e.innerHTML=CARTA.map(h=>`<div class="pagina">${h.map(g=>`<h3>${g.t}</h3><ul>${g.p.map(([n,c])=>`<li><span>${n}</span><span>${c||'– €'}</span></li>`).join('')}</ul>`).join('')}</div>`).join(''));
 $('[data-horas]').forEach(e=>e.innerHTML=[3,4,5,6,0,1,2].map(d=>`<div><dt>${DIAS[d]}</dt><dd>${HORAS[d].map(t=>`<span>${t.join(' a ')}</span>`).join('')||'Cerrado'}</dd></div>`).join(''));
-{ // abierto / cerrado, en hora de España
-  const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Madrid',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
-  const d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), h=p.hour+':'+p.minute;
-  const ya=HORAS[d].find(t=>h>=t[0]&&h<t[1]); let txt;
-  if(ya) txt='Abierto ahora, hasta las '+ya[1];
-  else for(let i=0;i<8&&!txt;i++){const k=(d+i)%7,t=HORAS[k].find(t=>i||t[0]>h); if(t) txt='Cerrado ahora. Abrimos '+(i==0?'hoy':i==1?'mañana':'el '+DIAS[k].toLowerCase())+' a las '+t[0]}
-  $('[data-estado]').forEach(e=>e.textContent=txt);
-}
