@@ -1,41 +1,98 @@
 <!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>Jícara, taberna de Belmonte</title><meta name="description" content="Taberna en Belmonte, Cuenca. Cocina manchega, vino, cañas y raciones para compartir.">
+<title>Jícara, taberna de Belmonte</title><meta name="description" content="Cocina manchega inquieta en Belmonte, Cuenca. De memoria, territorio y disfrute.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Pinyon+Script&family=Old+Standard+TT:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="base.css"><style>
-body{background:#fff;color:#161616;font-family:'Courier Prime',Courier,monospace}
-.hero{position:relative;height:min(58vh,600px);min-height:380px;display:grid;place-items:center;overflow:hidden;background:#b98a58}
-.hero>svg{position:absolute;inset:0;height:100%}
-.tile{position:relative;width:min(84vw,700px);padding:5% 8%;background:linear-gradient(170deg,#fffefb,#e9e4dc);border-radius:5px;box-shadow:inset 0 2px 0 #fff,inset 0 -5px 5px #b9b0a3,14px 24px 22px #3b1f0a99,3px 5px 4px #3b1f0a88}
-.intro,.dos{display:grid;grid-template-columns:1.2fr 1fr;gap:40px}.intro{padding-top:clamp(28px,4vw,56px)}
-h1,.dos h2{font-size:clamp(32px,5vw,58px);line-height:1.08;font-weight:400;letter-spacing:-.03em}
-.dos h2{font-size:clamp(28px,4vw,44px)}.dos h2::after{content:'';display:block;width:70px;height:4px;background:#e0261c;margin:22px 0 28px;transform:rotate(-3deg)}
-.btns a:first-child{background:#161616;color:#fff;border-color:#161616}.estado{margin-bottom:18px}
-/* mesa de baldosa de barro */
-.mesa{color:#2b1d12;font-family:'Old Standard TT',Georgia,serif;font-size:19px;overflow:hidden;background:linear-gradient(#6b2c18 4px,transparent 4px) 0 0/100% 190px,linear-gradient(90deg,#6b2c18 4px,transparent 4px) 0 0/190px 100%,linear-gradient(135deg,#a9502f,#8c3d22)}
-.mesa h2{text-wrap:balance;font:400 clamp(44px,6vw,76px)/1 'Pinyon Script',cursive;padding-bottom:12px;border-bottom:2px solid #b5302a}
-.historia,.carta{max-width:1100px;margin:auto}
-.historia{display:grid;grid-template-columns:.8fr 1.2fr;align-items:center}
-.tapa{position:relative;z-index:1;aspect-ratio:3/3.9;transform:rotate(-5deg);background:radial-gradient(circle at 80% 58%,#a9793f55 0 5%,transparent 6%),linear-gradient(115deg,#cfae77,#e6d1a4 35%,#d8bb88);border-radius:3px 10px 12px 3px;box-shadow:inset 30px 0 0 #1d1a17,inset 34px 0 6px #0005,6px 6px 0 -1px #f5ead0,8px 8px 0 -1px #b79b68,18px 26px 26px #2a0d0499;padding:15% 9% 12% 21%;display:flex;flex-direction:column;justify-content:space-between}
-.tapa p{font:clamp(26px,3.4vw,42px)/1.1 'Pinyon Script',cursive}
-.papel{background:repeating-linear-gradient(transparent 0 35px,#6d86a566 35px 36px),#f4e8ca;box-shadow:14px 20px 24px #2a0d0488}
-.hoja{background:#f4e8ca;margin-left:-28px;padding:44px clamp(24px,5vw,64px) 44px clamp(56px,7vw,90px);transform:rotate(1.2deg)}
-.hoja p{line-height:36px;font-size:21px;margin-top:20px}
-.carta{scroll-margin-top:32px;margin-top:clamp(56px,8vw,110px)}
-.carta h2{color:#f4e8ca;border-color:#f4e8ca;margin-bottom:28px}
-.cuaderno{display:grid;grid-template-columns:1fr 1fr;border-radius:8px;outline:7px solid #1d1a17}
-.pagina{padding:36px clamp(20px,4vw,56px) 60px}.pagina:first-child{background:linear-gradient(90deg,transparent 86%,#5b3a1a55)}.pagina:last-child{background:linear-gradient(270deg,transparent 86%,#5b3a1a55)}
-.pagina h3{font:400 clamp(34px,4vw,48px)/72px 'Pinyon Script',cursive;margin:0;color:#a12620}
-.pagina li{display:flex;justify-content:space-between;gap:16px;font-size:23px;line-height:36px}.pagina li span:last-child{white-space:nowrap}
-.nota{color:#f4e8ca;margin-top:26px}
-.casa{background:#ece8e1}footer{display:flex;flex-wrap:wrap;gap:12px 32px}
-@media(max-width:700px){.intro,.dos,.historia,.cuaderno{grid-template-columns:minmax(0,1fr)}.intro,.dos{gap:24px}.hero{height:50vh}.tapa{width:66%;justify-self:center}.hoja{margin:-50px 0 0;padding:84px 22px 36px}.pagina{padding-block:36px}.pagina:first-child,.pagina:last-child{background:none}}
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="base.css"><style>
+:root{--fondo:#0a0a0a;--claro:#f2f0ed;--suave:#b3aea8;--lado:max(6vw,20px)}
+html{scroll-padding-top:70px;color-scheme:dark}
+body{background:var(--fondo);color:var(--claro);font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:18px;line-height:1.6}
+h1,h2{font-weight:300;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(34px,4.4vw,64px);line-height:1.08}
+h2{font-size:clamp(34px,4.8vw,70px);line-height:1.05}
+p{max-width:32em;color:var(--suave)}
+a.enlace{display:inline-block;padding:10px 0;text-underline-offset:7px;text-decoration-thickness:1px}
+a.enlace:hover{text-decoration-thickness:2px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+
+.barra{position:fixed;inset:0 0 auto;z-index:5;display:flex;align-items:center;gap:clamp(20px,3vw,44px);padding:14px var(--lado) 34px;background:linear-gradient(#0a0a0af2 35%,transparent);font-size:17px}
+.barra a{padding:8px 0;text-decoration:none}.barra a:hover{text-decoration:underline;text-underline-offset:7px}
+.barra a:first-child{margin-right:auto;width:124px}
+.barra svg{stroke-width:8;overflow:visible}
+.barra a:last-child{border:1px solid #f2f0ed99;padding:7px 18px}
+
+.portada{position:relative;height:100svh;min-height:600px;display:flex;align-items:flex-end}
+.portada img{position:absolute;inset:0;object-position:50% 40%}
+.portada::after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 40%,#0a0a0ad9 78%,#0a0a0a)}
+.portada>div{position:relative;z-index:1;width:100%;padding:0 var(--lado) clamp(36px,5vw,64px);display:flex;justify-content:space-between;align-items:flex-end;gap:32px}
+.portada p{margin-top:12px;color:var(--claro)}
+.acciones{display:flex;gap:28px;white-space:nowrap;font-size:19px}
+
+.cocina{padding:clamp(88px,13vw,190px) var(--lado);display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,6vw,100px);align-items:start}
+.cocina .grande{aspect-ratio:4/5}.cocina .texto p{margin:26px 0 clamp(48px,8vw,120px)}
+.cocina .chica{aspect-ratio:3/4;width:78%;margin-left:auto}
+
+.ancha{position:relative;height:min(92vh,900px)}
+.ancha::after{content:'';position:absolute;inset:0;background:linear-gradient(#0a0a0a,transparent 24% 72%,#0a0a0a)}
+
+.carta{padding:clamp(72px,10vw,150px) var(--lado);display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,6vw,100px);align-items:start}
+.carta .foto{aspect-ratio:3/4}
+.carta h3{font-size:17px;font-weight:400;color:var(--suave);margin:44px 0 6px}
+.carta li{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid #ffffff24;font-size:clamp(21px,2vw,27px);font-weight:300;line-height:1.25}
+.aviso{font-size:16px;margin-top:16px}
+
+.historia{padding:clamp(56px,8vw,120px) var(--lado) clamp(88px,12vw,180px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,100px);align-items:center}
+.historia .foto{aspect-ratio:4/3}.historia p{margin-top:22px}
+
+.equipo{padding:0 var(--lado) clamp(72px,10vw,150px)}
+.equipo>div{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:clamp(28px,4vw,56px)}
+.equipo img{height:auto;aspect-ratio:2/3;filter:grayscale(1)}
+
+.cartel{aspect-ratio:3/4}
+.visita{padding:clamp(40px,6vw,90px) var(--lado) clamp(72px,9vw,130px);display:grid;grid-template-columns:4fr 3fr 4fr;gap:clamp(28px,6vw,100px)}
+.visita p{margin-top:20px}.visita .acciones{margin-top:18px}
+dl div{border-color:#ffffff24}dd{color:var(--suave)}
+footer{display:flex;flex-wrap:wrap;gap:10px 32px;padding:28px var(--lado) 84px;color:var(--suave);font-size:16px}
+.borrador{position:fixed;left:14px;bottom:14px;z-index:6;max-width:none;background:#0a0a0ae6;color:var(--claro);border:1px solid #ffffff40;padding:5px 12px;font-size:14px}
+
+@media(max-width:760px){
+ .barra a:nth-child(3){display:none}
+ .portada>div{flex-direction:column;align-items:flex-start;gap:14px;padding-bottom:64px}
+ .cocina,.carta,.historia,.visita{grid-template-columns:minmax(0,1fr)}
+ .cocina .texto{order:-1}.cocina .texto p{margin-bottom:0}.cocina .chica{display:none}
+ .cocina .grande{margin-inline:calc(-1*var(--lado))}
+ .portada img{height:84%}.portada::after{background:linear-gradient(transparent 38%,#0a0a0ad9 70%,#0a0a0a 83%)}
+ .ancha{height:64svh}.carta .foto{aspect-ratio:1}
+ .equipo>div{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*var(--lado));padding-inline:var(--lado);scroll-padding-left:var(--lado)}
+ .equipo img{flex:0 0 74%;width:74%;scroll-snap-align:start}.cartel{display:none}
+}
 </style></head><body>
-<header class="hero"><svg aria-hidden="true"><filter id="m" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".018 .024" numOctaves="6" seed="8"/><feDiffuseLighting lighting-color="#d6a670" surfaceScale="9"><feDistantLight azimuth="225" elevation="52"/></feDiffuseLighting></filter><rect width="100%" height="100%" filter="url(#m)"/></svg><div class="tile" data-logo></div></header>
-<main><section class="band intro"><h1>Una taberna para quedarse, en Belmonte.</h1><div><p class="estado" data-estado></p><div class="btns"><a data-tel>Llamar y reservar</a><a data-mapa>Cómo llegar</a><a href="#carta">Carta</a></div></div></section>
-<div class="band mesa">
-<section class="historia"><div class="tapa"><div data-logo></div><p>Belmonte,<br>1936</p></div><div class="papel hoja"><h2>Una medida de la casa</h2><p>En el recetario de la familia, escrito a mano en Belmonte en 1936, una palabra se repetía entre mantecados, rosquillos y buñuelos: jícara. Con ella se medía.</p><p>Noventa años después da nombre a esta taberna: cocina manchega puesta al día, vino, cañas y raciones para compartir.</p></div></section>
-<section class="carta" id="carta"><h2>La carta</h2><div class="papel cuaderno" data-carta></div><p class="nota">Platos de muestra. Faltan la carta, los precios y los alérgenos reales.</p></section>
-</div>
-<section class="band dos casa"><div><h2>Ven a vernos</h2><p>C. Ramón y Cajal, 4B<br>16640 Belmonte, Cuenca</p><p><a data-tel>624 42 66 18</a></p></div><dl data-horas></dl></section></main>
-<footer class="band" style="padding-block:32px"><span>Jícara, taberna de Belmonte</span><a href="https://www.instagram.com/jicara.belmonte/">Instagram</a></footer>
-<script src="comun.js"></script></body></html>
+<nav class="barra" aria-label="Principal"><a href="#inicio" data-logo></a><a href="#carta">Carta</a><a href="#visita">Dónde estamos</a><a data-tel>Reservar</a></nav>
+<main>
+<section class="portada" id="inicio"><picture><source media="(max-width:760px)" srcset="fotos/portada-movil-1200.jpg"><img src="fotos/portada-2400.jpg" srcset="fotos/portada-2400.jpg 2400w, fotos/portada-1400.jpg 1400w" sizes="100vw" width="2400" height="1600" alt="Láminas de carne en un cuenco mientras se vierte el caldo" fetchpriority="high"></picture>
+ <div><div><h1>Una taberna para quedarse.</h1><p data-estado></p></div><div class="acciones"><a class="enlace" data-tel>Reservar</a><a class="enlace" href="#carta">Ver carta</a><a class="enlace" data-mapa>Cómo llegar</a></div></div></section>
+
+<section class="cocina"><div class="grande"><img src="fotos/gilda-1500.jpg" srcset="fotos/gilda-1500.jpg 1500w, fotos/gilda-900.jpg 900w" sizes="(max-width:760px) 100vw, 52vw" width="1500" height="2250" alt="Aceite de oliva cayendo sobre dos gildas con queso" loading="lazy"></div>
+ <div class="texto"><h2>Cocina manchega inquieta.</h2><p>De memoria, territorio y disfrute. Recetas, productos y sabores de Belmonte, cocinados hoy.</p><div class="chica"><img src="fotos/rallado-1000.jpg" srcset="fotos/rallado-1000.jpg 1000w, fotos/rallado-600.jpg 600w" sizes="30vw" width="1000" height="1500" alt="Rallando sobre el plato bajo la lámpara" loading="lazy"></div></div></section>
+
+<div class="ancha"><img src="fotos/tosta-2400.jpg" srcset="fotos/tosta-2400.jpg 2400w, fotos/tosta-1200.jpg 1200w" sizes="100vw" width="2400" height="1600" alt="Tosta con anchoa sobre un taco de madera" loading="lazy"></div>
+
+<section class="carta" id="carta"><div class="foto"><img src="fotos/carta-854.jpg" width="854" height="1280" alt="La carta de Jícara, con el castillo de Belmonte dibujado en la tapa" loading="lazy"></div>
+ <div><h2>La carta</h2><p class="aviso">Platos de muestra. Faltan la carta, los precios y los alérgenos reales.</p><div id="lista"></div></div></section>
+
+<div class="ancha"><img src="fotos/mesa-2400.jpg" srcset="fotos/mesa-2400.jpg 2400w, fotos/mesa-1200.jpg 1200w" sizes="100vw" width="2400" height="1600" alt="Mesa puesta vista desde arriba, con dulces y pistachos en el centro" loading="lazy"></div>
+
+<section class="historia"><div><h2>Jícara era una medida.</h2><p>En el recetario de la familia, escrito a mano en Belmonte en 1936, una palabra se repetía entre mantecados, rosquillos y buñuelos: jícara. Con ella se medía.</p><p>Noventa años después da nombre a esta casa.</p></div>
+ <div class="foto"><img src="fotos/dulce-1600.jpg" srcset="fotos/dulce-1600.jpg 1600w, fotos/dulce-900.jpg 900w" sizes="(max-width:760px) 100vw, 44vw" width="1600" height="1067" alt="Dulces con dibujo de estrella y pistachos" loading="lazy"></div></section>
+
+<section class="equipo"><h2>Quien está en la cocina.</h2><div><img src="fotos/equipo2-854.jpg" width="854" height="1280" alt="Cocinero salteando con una llamarada" loading="lazy"><img src="fotos/equipo1-854.jpg" width="854" height="1280" alt="Cocinera sonriendo mientras coloca anchoas sobre las tostas" loading="lazy"><img src="fotos/equipo3-854.jpg" width="854" height="1280" alt="Dos cocineros preparando el servicio" loading="lazy"></div></section>
+
+<section class="visita" id="visita"><div><h2>Ven a vernos.</h2><p>C. Ramón y Cajal, 4B<br>16640 Belmonte, Cuenca</p><div class="acciones"><a class="enlace" data-tel>624 42 66 18</a><a class="enlace" data-mapa>Cómo llegar</a></div></div>
+ <div class="cartel"><img src="fotos/cartel-854.jpg" width="854" height="1280" alt="Cartel de Jícara bajo el alero de teja" loading="lazy"></div>
+ <div><dl data-horas></dl><p class="aviso">Horario pendiente de confirmar.</p></div></section>
+</main>
+<footer><span>Jícara, taberna de Belmonte</span><a href="https://www.instagram.com/jicara.belmonte/">Instagram</a></footer>
+<p class="borrador">Borrador</p>
+<script src="comun.js"></script><script>
+// Platos de muestra: ['Plato','12,50 €']
+const PLATOS={'Para empezar':[['Gilda de paloma torcaz',''],['Caldo de la casa',''],['Croquetas','']],'De la cocina':[['Bacalao','']],'De postre':[['Flan','']]};
+document.getElementById('lista').innerHTML=Object.entries(PLATOS).map(([t,p])=>`<h3>${t}</h3><ul>${p.map(([n,c])=>`<li><span>${n}</span><span>${c}</span></li>`).join('')}</ul>`).join('');
+</script></body></html>
